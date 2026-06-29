@@ -71,6 +71,7 @@ Social media icons
 Newsletter subscription form
 Copyright information
 Includes a Back-to-Top button for quick navigation to the top of the webpage.
+
 ⚙️ Workflow
 1.User opens the Aurora Café website.
 2.The Hero section introduces the café and provides navigation options.
